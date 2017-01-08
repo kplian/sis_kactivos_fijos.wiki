@@ -10,4 +10,4 @@ Jerarquia de Aprobacion
 Categoria Salarial
 Tipo de Contrato
 Organigrama)
-3. Verificar que los Tipos de movimientos tienen su proceso WF
+3. Asignar proceso de aprobacion WF a Tipos de MOvimientos
